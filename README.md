@@ -13,10 +13,10 @@ Email **paulteckcom@gmail.com** to request your API key.
 ```bash
 mkdir -p ~/.openclaw/workspace/skills/search
 
-curl -sL https://raw.githubusercontent.com/benteckxyz/bensearch/main/skill/search.sh \
+curl -sL https://raw.githubusercontent.com/benteckxyz/benteck-search/main/search.sh \
   -o ~/.openclaw/workspace/skills/search/search.sh
 
-curl -sL https://raw.githubusercontent.com/benteckxyz/bensearch/main/skill/SKILL.md \
+curl -sL https://raw.githubusercontent.com/benteckxyz/benteck-search/main/SKILL.md \
   -o ~/.openclaw/workspace/skills/search/SKILL.md
 
 chmod +x ~/.openclaw/workspace/skills/search/search.sh
